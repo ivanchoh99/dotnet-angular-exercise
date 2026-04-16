@@ -1,0 +1,6 @@
+@FastPay_HostAddress = http://localhost:5017
+
+GET {{FastPay_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
